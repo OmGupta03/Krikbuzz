@@ -1,0 +1,14 @@
+{
+  "name": "@krikbuzz/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@krikbuzz/shared": "*",
+    "express": "^5.1.0",
+    "pg": "^8.23.1"
+  }
+}
